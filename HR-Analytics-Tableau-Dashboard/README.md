@@ -17,3 +17,7 @@ HR Analytics Dataset
 View the interactive dashboard here:
 
 https://public.tableau.com/app/profile/preetham.padala/viz/HRAnalyticsDashboardEmployeePromotionInsights/HRAnalyticsDashboardEmployeePromotionInsights
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](dashboard.png)
